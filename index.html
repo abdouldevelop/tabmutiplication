@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tab Monsieur CAMARA</title>
+
+    <!-- Police Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Feuille de style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- En-tête -->
+        <header class="header">
+            <h1>📚 Tab Monsieur CAMARA</h1>
+            <p>Apprenez facilement les tables de multiplication de 2 à 11</p>
+        </header>
+
+        <!-- Sélection de la table -->
+        <section class="card">
+            <h2>Choisir une table</h2>
+
+            <select id="tableSelect">
+                <option value="">-- Sélectionnez une table --</option>
+                <option value="2">Table de 2</option>
+                <option value="3">Table de 3</option>
+                <option value="4">Table de 4</option>
+                <option value="5">Table de 5</option>
+                <option value="6">Table de 6</option>
+                <option value="7">Table de 7</option>
+                <option value="8">Table de 8</option>
+                <option value="9">Table de 9</option>
+                <option value="10">Table de 10</option>
+                <option value="11">Table de 11</option>
+            </select>
+
+            <button id="showTableBtn">
+                Afficher la table
+            </button>
+        </section>
+
+        <!-- Affichage de la table -->
+        <section class="card">
+            <h2>Table de multiplication</h2>
+
+            <div id="tableDisplay" class="table-display">
+
+                <div class="placeholder">
+                    Sélectionnez une table pour commencer.
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Quiz -->
+        <section class="card">
+            <h2>Mode Entraînement</h2>
+
+            <div class="quiz-container">
+
+                <div id="question" class="question">
+                    Cliquez sur "Nouvelle Question"
+                </div>
+
+                <input
+                    type="number"
+                    id="answer"
+                    placeholder="Votre réponse"
+                    autocomplete="off">
+
+                <div class="quiz-buttons">
+                    <button id="newQuestionBtn">
+                        Nouvelle Question
+                    </button>
+
+                    <button id="checkAnswerBtn">
+                        Valider
+                    </button>
+                </div>
+
+                <div id="feedback" class="feedback"></div>
+
+            </div>
+        </section>
+
+        <!-- Statistiques -->
+        <section class="card">
+            <h2>Statistiques</h2>
+
+            <div class="stats">
+
+                <div class="stat-box">
+                    <span class="label">Score</span>
+                    <span id="score">0</span>
+                </div>
+
+                <div class="stat-box">
+                    <span class="label">Réussites</span>
+                    <span id="success">0</span>
+                </div>
+
+                <div class="stat-box">
+                    <span class="label">Erreurs</span>
+                    <span id="errors">0</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Pied de page -->
+        <footer class="footer">
+            <p>
+                © 2026 - Tab Monsieur CAMARA |
+                Apprendre les tables de multiplication en s'amusant.
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
